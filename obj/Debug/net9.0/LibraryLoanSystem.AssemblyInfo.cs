@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibraryLoanSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47a0e04f92be3aa275e83f5380895e915df4164b")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibraryLoanSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibraryLoanSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

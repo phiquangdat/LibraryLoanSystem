@@ -2,3 +2,14 @@
 /Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.AssemblyInfoInputs.cache
 /Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.AssemblyInfo.cs
 /Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.csproj.CoreCompileInputs.cache
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.sourcelink.json
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/bin/Debug/net9.0/LibraryLoanSystem
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/bin/Debug/net9.0/LibraryLoanSystem.deps.json
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/bin/Debug/net9.0/LibraryLoanSystem.runtimeconfig.json
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/bin/Debug/net9.0/LibraryLoanSystem.dll
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/bin/Debug/net9.0/LibraryLoanSystem.pdb
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.dll
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/refint/LibraryLoanSystem.dll
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.pdb
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.genruntimeconfig.cache
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/ref/LibraryLoanSystem.dll

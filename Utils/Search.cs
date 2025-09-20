@@ -13,7 +13,7 @@ namespace LibraryLoanSystem.Utils
 
     public static Customer GetCustomerById(List<Customer> customers, Guid customerId)
     {
-      return customers.FirstOrDefault(c => c.customerId = customerId);
+      return customers.FirstOrDefault(c => c.CustomerId == customerId);
     }
   }
 }
