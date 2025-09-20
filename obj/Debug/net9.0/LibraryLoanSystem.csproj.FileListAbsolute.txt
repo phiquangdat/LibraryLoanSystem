@@ -1,0 +1,4 @@
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.AssemblyInfoInputs.cache
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.AssemblyInfo.cs
+/Users/phiquangdat/Documents/GitHub/LibraryLoanSystem/obj/Debug/net9.0/LibraryLoanSystem.csproj.CoreCompileInputs.cache
